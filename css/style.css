@@ -1,24 +1,247 @@
 :root {
- --bg: #0f0E0D;
- --surface: #171614;
- --surface-2: #201E1C;
- --surface-hover: #2A2724;
- --border: #2E2B28;
- --text: #F3EFEA;
- --text-muted: #A8A29A;
- --accent: #F08A3C;
- --accent-hover: #FF9C52;
- --on-accent: #1A0F06;
- --danger: #FF7A6B;
- --bglight: #FAF8F5;
---surfacelight: #FFFFFF;
- --surface-2light: #F1EDE8;
- --surface-hoverlight: #E8E2DB;
- --borderlight: #E2DCD4;
- --textlight: #1C1A17;
- --text-mutedlight: #635D55;
- --accentlight: #B4530F;
- --accent-hoverlight: #97440A;
- --on-accentlight: #FFFFFF;
- --dangerlight: #B3261E;
+    --bg: #0f0E0D;
+    --surface: #171614;
+    --surface-2: #201E1C;
+    --surface-hover: #2A2724;
+    --border: #2E2B28;
+    --text: #F3EFEA;
+    --text-muted: #A8A29A;
+    --accent: #F08A3C;
+    --accent-hover: #FF9C52;
+    --on-accent: #1A0F06;
+    --danger: #FF7A6B;
+    --bglight: #FAF8F5;
+    --surfacelight: #FFFFFF;
+    --surface-2light: #F1EDE8;
+    --surface-hoverlight: #E8E2DB;
+    --borderlight: #E2DCD4;
+    --textlight: #1C1A17;
+    --text-mutedlight: #635D55;
+    --accentlight: #B4530F;
+    --accent-hoverlight: #97440A;
+    --on-accentlight: #FFFFFF;
+    --dangerlight: #B3261E;
 }
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: var(--bglight);
+    color: var(--textlight);
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    line-height: 1.5;
+    display: grid;
+    grid-template-columns: 240px 1fr;
+    grid-template-rows: 64px 1fr;
+    grid-template-areas: 
+    "side top"
+    "side main";
+    padding-bottom: 88px;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+ul, ol {
+    list-style: none;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+button {
+    font: inherit;
+    background: none;
+    border: none;
+    color: inherit;
+    cursor: pointer;
+}
+
+.sidebar {
+    grid-area: side;
+    background: var(--surfacelight);
+    border-right: 1px solid var(--borderlight);
+    padding: 24px 16px;
+    position: sticky;
+    top: 0;
+    height: calc(100vh - 88px);
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+.sidebar nav a {
+    font-weight: 600;
+}
+.sidebar .library {
+    border-top: 1px solid var(--borderlight) ;
+    padding-top: 16px;
+}
+.sidebar .library .likedmusik {
+    font-weight: 600;
+}
+.sidebar nav a,
+.sidebar .library a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 12px;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    letter-spacing: -0.05em;
+    color: var(--text-mutedlight);
+}
+.sidebar nav a:hover,
+.sidebar .library a:hover {
+    background: var(--surface-2light);
+    color: var(--textlight);
+}
+.sidebar nav a[aria-current="page"] {
+    background: var(--surface-2light);
+    color: var(--textlight);
+}
+.sidebar nav a[aria-current="page"] svg {
+    color: var(--accentlight);
+}
+.sidebar svg { 
+    width: 20px; 
+    height: 20px; 
+    flex-shrink: 0; 
+}
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 1.5rem;
+    font-weight: 700;
+    padding: 0 12px;
+}
+.dhun-logo{
+    width: 32px;
+    height: 32px;
+}
+.topbar {
+    grid-area: top;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0px 24px;
+    position: sticky;
+    top: 0;
+    background: var(--bglight);
+    z-index: 10;
+}
+.topbar-left,
+.topbar-right {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.topbar-left button {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: var(--surface-2light);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.topbar-left svg {
+    width: 20px;
+    height: 20px;
+}
+.topbar-right button {
+    background: var(--bglight);
+    color: var(--text-mutedlight);
+    font-weight: 700;
+    letter-spacing: -0.05em;
+    padding: 8px 16px;
+    border-radius: 999px;
+    border: 1px solid var(--borderlight);
+}
+.profile-picture {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+main {
+    grid-area: main;
+}
+.player {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 88px;
+    background: var(--surfacelight);
+    border-top: 1px solid var(--borderlight);
+
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    align-items: center;
+    padding: 0px 16px;
+    gap: 16px;
+    z-index: 20;
+}
+.player-track {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-width: 0;
+}
+.player-track img {
+    width: 56px;
+    height: 56px;
+    border-radius: 6px;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+.player-track div {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+.player-track div a:first-child {
+    font-size: 0.9rem;
+    font-weight: 600;
+    letter-spacing: -0.05em;
+}
+.player-track div a:last-child {
+    font-size: 0.7rem;
+    font-weight: 400;
+    letter-spacing: -0.05em;
+}
+.player-controls {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    width: 100%;
+    max-width: 560px;
+}
+.player-buttons {
+    display: flex;
+    align-items: center;
+    gap: 55px;
+}
+.player-buttons button {
+    color: var(--text-mutedlight);
+    display: flex;
+}
+.player-buttons button:hover {
+    color: var(--textlight);
+}
+.player-buttons svg {
+    width: 20px;
+    height: 20px;
+}
+
+
