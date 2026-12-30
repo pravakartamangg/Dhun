@@ -1,0 +1,24 @@
+:root {
+ --bg: #0f0E0D;
+ --surface: #171614;
+ --surface-2: #201E1C;
+ --surface-hover: #2A2724;
+ --border: #2E2B28;
+ --text: #F3EFEA;
+ --text-muted: #A8A29A;
+ --accent: #F08A3C;
+ --accent-hover: #FF9C52;
+ --on-accent: #1A0F06;
+ --danger: #FF7A6B;
+ --bglight: #FAF8F5;
+--surfacelight: #FFFFFF;
+ --surface-2light: #F1EDE8;
+ --surface-hoverlight: #E8E2DB;
+ --borderlight: #E2DCD4;
+ --textlight: #1C1A17;
+ --text-mutedlight: #635D55;
+ --accentlight: #B4530F;
+ --accent-hoverlight: #97440A;
+ --on-accentlight: #FFFFFF;
+ --dangerlight: #B3261E;
+}
