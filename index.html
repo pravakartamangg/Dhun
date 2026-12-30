@@ -10,13 +10,13 @@
 
 <body>
     <aside class="sidebar">
-        <a href="index.html" class="logo" aria-current="page">
+        <a href="index.html" class="logo">
             <img src="images/logo.png" alt="Logo" class="dhun-logo"> Dhun
         </a>
 
         <nav>
             <ul>
-                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html" aria-current="page">Home</a></li>
                 <li><a href="search.html">Search</a></li>
                 <li><a href="profile.html#playlists">Your Library</a></li>
             </ul>
@@ -72,18 +72,43 @@
 
         <section class="chips">
             <h2>Filter</h2>
+            <ul class="chip-list">
+                <li><button type="button" class="chip active">All</button></li>
+                <li><button type="button" class="chip">Hip-Hop</button></li>
+                <li><button type="button" class="chip">Electronic</button></li>
+                <li><button type="button" class="chip">Underground</button></li>
+                <li><button type="button" class="chip">Pop</button></li>
+            </ul>
         </section>
 
         <section class="quick-picks">
             <h2>Quick Picks</h2>
+            <ul class="quick-picks-list">
+                <li><a href="playlist.html" class="quick-pick-item"><img src="images/playlist-cover.jpg" alt="War Vault"><span>War Vault</span></a></li>
+                <li><a href="playlist.html" class="quick-pick-item"><img src="images/cover-2.jpg" alt="Evening Tunes"><span>Evening Tunes</span></a></li>
+                <li><a href="playlist.html" class="quick-pick-item"><img src="images/cover-3.jpg" alt="Deep Focus"><span>Deep Focus</span></a></li>
+                <li><a href="playlist.html" class="quick-pick-item"><img src="images/cover-4.jpg" alt="Underground"><span>Underground</span></a></li>
+            </ul>
         </section>
 
         <section class="made-for-you">
             <h2>Made for you</h2>
+            <ul class="made-for-you-list">
+                <li><a href="playlist.html" class="made-for-you-item"><img src="images/cover-5.jpg" alt="Daily Mix 1"><span>Daily Mix 1</span></a></li>
+                <li><a href="playlist.html" class="made-for-you-item"><img src="images/cover-6.jpg" alt="Daily Mix 2"><span>Daily Mix 2</span></a></li>
+                <li><a href="playlist.html" class="made-for-you-item"><img src="images/cover-7.jpg" alt="Chill Vibes"><span>Chill Vibes</span></a></li>
+                <li><a href="playlist.html" class="made-for-you-item"><img src="images/cover-8.jpg" alt="Focus Flow"><span>Focus Flow</span></a></li>
+            </ul>
         </section>
 
         <section class="charts">
             <h2>Charts</h2>
+            <ul class="charts-list">
+                <li><a href="playlist.html" class="chart-item"><span>1</span><img src="images/cover-1.jpg" alt="Top 50 Global"><span>Top 50 Global</span></a></li>
+                <li><a href="playlist.html" class="chart-item"><span>2</span><img src="images/cover-2.jpg" alt="Top 50 USA"><span>Top 50 USA</span></a></li>
+                <li><a href="playlist.html" class="chart-item"><span>3</span><img src="images/cover-3.jpg" alt="Viral 50"><span>Viral 50</span></a></li>
+                <li><a href="playlist.html" class="chart-item"><span>4</span><img src="images/cover-4.jpg" alt="New Music Friday"><span>New Music Friday</span></a></li>
+            </ul>
         </section>
 
         <footer>
@@ -96,8 +121,8 @@
         <div class="player-track">
             <img src="images/cover-1.jpg" alt="Track Cover">
             <div>
-                <a href="playlist.html">Song name</a>
-                <a href="artist.html">Artist name</a>
+                <a href="playlist.html">Wavy</a>
+                <a href="artist.html">Weiland</a>
             </div>
         </div>
 

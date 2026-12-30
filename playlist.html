@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Playlists</title>
+    <title>War Vault — Dhun</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 
@@ -16,9 +16,9 @@
 
         <nav>
             <ul>
-                <li><a href="index.html" aria-current="page">Home</a></li>
+                <li><a href="index.html">Home</a></li>
                 <li><a href="search.html">Search</a></li>
-                <li><a href="profile.html#playlists">Your Library</a></li>
+                <li><a href="profile.html#playlists" aria-current="page">Your Library</a></li>
             </ul>
         </nav>
 
@@ -73,7 +73,7 @@
             <div class="playlist-info">
                 <p>Playlist</p>
                 <h1>War Vault</h1>
-                <p>uh songs</p>
+                <p>Curated by War • 5 songs, 17 min</p>
                 <p><a href="profile.html">war</a> • 5 songs • 17 mins</p>
             </div>
         </header>
@@ -117,80 +117,82 @@
 
         <section class="tracks">
             <h2>Tracks in war vault</h2>
-            <table>
+            <table class="track-table">
+                <caption>Tracks in War Vault</caption>
                 <thead>
                     <tr>
-                        <th>#</th>
-                        <th>Title</th>
-                        <th>Play</th>
-                        <th>time</th>
+                        <th scope="col">#</th>
+                        <th scope="col">Title</th>
+                        <th scope="col">Plays</th>
+                        <th scope="col">Time</th>
                     </tr>
                 </thead>
                 <tbody>
                     <tr>
                         <td class="track-number">1</td>
                         <td class="track-title"><img src="images/cover-1.jpg" alt="Track Cover">
-                            <div><span>song1</span><a href="artist.html">Artist1</a></div>
+                            <div><span>Wavy</span><a href="artist.html">Weiland</a></div>
                         </td>
                         <td class="track-plays">
-                            1,207
+                            1,207,329
                         </td>
                         <td class="track-time">
-                            3:45
+                            3:00
                         </td>
                     </tr>
                     <tr>
-                        <td class="track-number">1</td>
-                        <td class="track-title"><img src="images/cover-1.jpg" alt="Track Cover">
-                            <div><span>song1</span><a href="artist.html">Artist1</a></div>
+                        <td class="track-number">2</td>
+                        <td class="track-title"><img src="images/cover-2.jpg" alt="Track Cover">
+                            <div><span>XanX Queen</span><a href="artist.html">Weiland</a></div>
                         </td>
                         <td class="track-plays">
-                            1,207
+                            987,451
                         </td>
                         <td class="track-time">
-                            3:45
+                            2:45
                         </td>
                     </tr>
                     <tr>
-                        <td class="track-number">1</td>
-                        <td class="track-title"><img src="images/cover-1.jpg" alt="Track Cover">
-                            <div><span>song1</span><a href="artist.html">Artist1</a></div>
+                        <td class="track-number">3</td>
+                        <td class="track-title"><img src="images/cover-3.jpg" alt="Track Cover">
+                            <div><span>Floor Seats</span><a href="artist.html">Weiland</a></div>
                         </td>
                         <td class="track-plays">
-                            1,207
+                            654,218
                         </td>
                         <td class="track-time">
-                            3:45
+                            3:12
                         </td>
                     </tr>
                     <tr>
-                        <td class="track-number">1</td>
-                        <td class="track-title"><img src="images/cover-1.jpg" alt="Track Cover">
-                            <div><span>song1</span><a href="artist.html">Artist1</a></div>
+                        <td class="track-number">4</td>
+                        <td class="track-title"><img src="images/cover-4.jpg" alt="Track Cover">
+                            <div><span>Goyard</span><a href="artist.html">Weiland</a></div>
                         </td>
                         <td class="track-plays">
-                            1,207
+                            523,891
                         </td>
                         <td class="track-time">
-                            3:45
+                            2:58
                         </td>
                     </tr>
                     <tr>
-                        <td class="track-number">1</td>
-                        <td class="track-title"><img src="images/cover-1.jpg" alt="Track Cover">
-                            <div><span>song1</span><a href="artist.html">Artist1</a></div>
+                        <td class="track-number">5</td>
+                        <td class="track-title"><img src="images/cover-5.jpg" alt="Track Cover">
+                            <div><span>CEO</span><a href="artist.html">Weiland</a></div>
                         </td>
                         <td class="track-plays">
-                            1,207
+                            412,657
                         </td>
                         <td class="track-time">
-                            3:45
+                            3:30
                         </td>
                     </tr>
                 </tbody>
                 <tfoot>
                     <tr>
-                        <td colspan="4">5 songs, 17 minutes</td>
+                        <td colspan="3">5 songs</td>
+                        <td>17:25</td>
                     </tr>
                 </tfoot>
             </table>
@@ -201,10 +203,10 @@
             <ul class="recommended-list">
                 <li class="recommended-item"> 
                     <a href="playlist.html" class="recommended-song">
-                        <img src="images/">
+                        <img src="images/cover-6.jpg" alt="">
                         <div>
-                            <span>Song1</span>
-                            <span>Artist1</span>
+                            <span>Fetti</span>
+                            <span>Weiland</span>
                         </div>
                     </a>
                     <button type="button">
@@ -214,10 +216,10 @@
 
                                 <li class="recommended-item"> 
                     <a href="playlist.html" class="recommended-song">
-                        <img src="images/">
+                        <img src="images/cover-7.jpg" alt="">
                         <div>
-                            <span>Song1</span>
-                            <span>Artist1</span>
+                            <span>Choppa</span>
+                            <span>Weiland</span>
                         </div>
                     </a>
                     <button type="button">
@@ -227,10 +229,10 @@
 
                                 <li class="recommended-item"> 
                     <a href="playlist.html" class="recommended-song">
-                        <img src="images/">
+                        <img src="images/cover-8.jpg" alt="">
                         <div>
-                            <span>Song1</span>
-                            <span>Artist1</span>
+                            <span>Flossin</span>
+                            <span>Weiland</span>
                         </div>
                     </a>
                     <button type="button">
@@ -246,8 +248,8 @@
         <div class="player-track">
             <img src="images/cover-1.jpg" alt="Track Cover">
             <div>
-                <a href="playlist.html">Song name</a>
-                <a href="artist.html">Artist name</a>
+                <a href="playlist.html">Wavy</a>
+                <a href="artist.html">Weiland</a>
             </div>
         </div>
 
