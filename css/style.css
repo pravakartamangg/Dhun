@@ -137,6 +137,7 @@ button {
     top: 0;
     background: var(--bglight);
     z-index: 10;
+    border-bottom: 1px solid var(--borderlight);
 }
 .topbar-left,
 .topbar-right {
@@ -230,7 +231,7 @@ main {
 .player-buttons {
     display: flex;
     align-items: center;
-    gap: 55px;
+    gap: 24px;
 }
 .player-buttons button {
     color: var(--text-mutedlight);
@@ -243,5 +244,125 @@ main {
     width: 20px;
     height: 20px;
 }
+.player-buttons button:nth-child(3) {
+    width: 44px;
+    height: 44px;
+    padding: 0px;
+    flex-shrink: 0;
+    display: flex;
+    border-radius: 50%;
+    background: var(--accentlight);
+    color: var(--on-accentlight);
+    justify-content: center;
+    align-items: center;
+}
+.player-buttons svg {
+    width: 18px;
+    height: 18px;
+    stroke-width: 1.5;
+}
+
+.player-buttons button:nth-child(3) svg {
+    width: 20px;
+    height: 20px;
+    fill: currentColor;
+    margin-left: 2px;
+}
+.player-progress {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+}
+.player-progress span {
+    font-family: 0.75rem;
+    color: var(--text-mutedlight);
+    min-width: 36px;
+    text-align: center;
+}
+.player-progress input {
+    height: 1x;
+    cursor: pointer;
+    flex: 1;
+    accent-color: var(--on-accent);
+    transform: scaleY(0.7);
+}
+.player-volume {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 8px;
+}
+.player-volume button {
+    color: var(--text-mutedlight);
+    display: flex;
+}
+.player-volume button:hover {
+    color: var(--textlight);
+}
+.player-volume svg {
+    height: 20px;
+    width: 20px;
+}
+.player-volume input {
+    width: 85px;
+    transform: scaleY(0.5);
+    accent-color: var(--textlight);
+}
+.player-progress input::-webkit-slider-thumb, 
+.player-volume input::-webkit-slider-thumb {
+
+    opacity: 0;
+}
+main {
+    padding: 24px;
+    display: flex;
+    gap: 32px;
+    flex-direction: column;
+    min-width: 0;
+}
+main h1 {
+    font-size: 2rem;
+    font-weight: 700;
+    letter-spacing: -0.05em;
+    line-height: 1.1;
+}
+.chip-list {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-bottom: -10px;
+}
+.chip{
+    padding: 8px 16px;
+    border-radius: 999px;
+    background: var(--surface-2light);
+    color: var(--textlight);
+    font-size: 0.9rem;
+    font-weight: 600;
+    letter-spacing: -0.05em;
+    border: 1px solid var(--borderlight);
+    transition:  background 0.15s;
+}
+.chip:hover {
+    background: var(--surface-hoverlight);
+}
+.chip.active {
+    background: var(--textlight);
+    color: var(--surfacelight);
+}
+.quick-pick-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 12px;
+}
+.quick-pick-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+}
+
 
 
