@@ -494,9 +494,97 @@ main h1 {
     font-weight: 600;
     letter-spacing: -0.05em;
 }
-
-
-
+.sidebar .library > a[aria-current="page"] {
+    background: var(--surface-2light);
+    color: var(--textlight);
+}
+.sidebar .library > a[aria-current="page"] svg {
+    color: var(--accent);
+    fill: currentColor;
+}
+.playlist-header {
+    display: flex;
+    align-items: flex-end;
+    gap: 30px;
+}
+.playlist-header img {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 12px;
+    flex-shrink: 0;
+    box-shadow: 0 8px 20px rgb(0 0 0 /0.35 );
+}
+.playlist-header div {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    min-width: 0;
+}
+.playlist-header p:first-child {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: var(--text-mutedlight);
+    letter-spacing: -0.05em;
+}
+.playlist-header h1 {
+    font-size: 4rem;
+    font-weight: 800;
+    letter-spacing: -0.04em;
+    line-height: 1.05;
+}
+.playlist-header div p:nth-child(3), 
+.playlist-header div p:last-child {
+    font-size: 0.9rem;
+    color: var(--text-mutedlight);
+}
+.playlist-header div p:last-child{
+    color: var(--textlight);
+    font-weight: 600;
+}
+.playlist-header div p:last-child a {
+    color: var(--textlight);
+    font-weight: 600;
+}
+.playlist-header div p:last-child a:hover {
+    text-decoration: underline;
+}
+.playlist-actions {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+.playlist-actions button:first-child {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    background: var(--accent);
+    color: var(--surface);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    transition: transform 0.15s;
+}
+.playlist-actions button:first-child:hover {
+    transform: scale(1.05);
+}
+.playlist-actions button:first-child svg {
+    width: 24px;
+    height: 24x;
+    fill: currentColor;
+}
+.playlist-actions button:not(:first-child) {
+    color: var(--text-mutedlight);
+}
+.playlist-actions button:not(:first-child):hover {
+    color: var(--textlight);
+}
+.playlist-actions button:not(:first-child) svg {
+    width: 28px;
+    height: 28px;
+    stroke-width: 1.8;
+}
 
 
 
