@@ -10,6 +10,8 @@ I used Claude to generate a UI reference and a rough build plan, then recreated 
 
 No JavaScript, no frameworks. Just 5 HTML pages and one CSS file.
 
+**Live demo:** [View Dhun live](https://dhun-iota.vercel.app/)
+
 ## Screenshots
 
 ### Home
@@ -64,7 +66,7 @@ Clone the repo and open `index.html` in your browser. That is it.
 
 ```bash
 git clone https://github.com/pravakartamangg/Dhun
-cd dhun
+cd Dhun
 ```
 
 Or use the Live Server extension in VS Code if you want auto reload while editing.
@@ -72,7 +74,7 @@ Or use the Live Server extension in VS Code if you want auto reload while editin
 ## Project structure
 
 ```
-dhun/
+Dhun/
 ├── index.html
 ├── search.html
 ├── playlist.html
