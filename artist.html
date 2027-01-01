@@ -4,29 +4,53 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Weiland - Dhun</title>
+    <title>Dhun</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
     <aside class="sidebar">
         <a href="index.html" class="logo">
-            <img src="images/logo.png" alt="Logo" class="dhun-logo"> Dhun
+            <img src="images/logo.svg" alt="Logo" class="dhun-logo"> Dhun
         </a>
 
         <nav>
             <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="search.html">Search</a></li>
-                <li><a href="profile.html#playlists" aria-current="page">Your Library</a></li>
+                <li><a href="index.html" aria-current="page"> <svg xmlns="http://www.w3.org/2000/svg" width="24"
+                            height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-house preview-icon">
+                            <path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8" />
+                            <path
+                                d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+                        </svg> Home</a></li>
+                <li><a href="search.html"> <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-search preview-icon">
+                            <path d="m21 21-4.34-4.34" />
+                            <circle cx="11" cy="11" r="8" />
+                        </svg>Search</a></li>
+                <li><a href="profile.html#playlists"> <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round"
+                            class="lucide lucide-library-big preview-icon">
+                            <rect width="8" height="18" x="3" y="3" rx="1" />
+                            <path d="M7 3v18" />
+                            <path
+                                d="M20.4 18.9c.2.5-.1 1.1-.6 1.3l-1.9.7c-.5.2-1.1-.1-1.3-.6L11.1 5.1c-.2-.5.1-1.1.6-1.3l1.9-.7c.5-.2 1.1.1 1.3.6Z" />
+                        </svg>Your Library</a></li>
             </ul>
         </nav>
 
         <div class="library">
-            <a href="playlist.html">Liked Songs</a>
+            <a href="playlist.html" class="likedmusik"> <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" class="lucide lucide-heart preview-icon">
+                    <path
+                        d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5" />
+                </svg>Liked Songs</a>
             <ul>
-                <li><a href="playlist.html">Evening Tunes</a></li>
-                <li><a href="playlist.html">Deep Focus</a></li>
+                <li><a href="playlist.html">Pluggnb</a></li>
+                <li><a href="playlist.html">Hip-Hop</a></li>
                 <li><a href="playlist.html">Pop</a></li>
                 <li><a href="playlist.html">Underground</a></li>
             </ul>
@@ -71,17 +95,11 @@
         <header class="artist-hero">
             <img src="images/weiland.jpg" alt="Weiland">
             <p class="verified">
-                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
-                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-                    class="lucide lucide-badge-check preview-icon">
-                    <path
-                        d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76" />
-                    <path d="m16 9-5.5 5.5L8 12" />
-                </svg>
+                <img src="images/verif.png" alt="Verified Icon" class="verified-icon">
                 Verified artist
             </p>
             <h1>Weiland</h1>
-            <p>1.2M monthly listeners</p>
+            <p>304.5k monthly listeners</p>
         </header>
 
         <div class="artist-actions">
@@ -95,58 +113,59 @@
             <button type="button">
                 Follow
             </button>
-            <button type="button" aria-label="More options">
-                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
-                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-                    class="lucide lucide-ellipsis preview-icon">
-                    <circle cx="12" cy="12" r="1" />
-                    <circle cx="19" cy="12" r="1" />
-                    <circle cx="5" cy="12" r="1" />
-                </svg>
-            </button>
         </div>
 
         <section class="popular">
             <h2>Popular</h2>
             <ol class="popular-list">
                 <li class="popular-item">
-                    <img src="images/cover-1.jpg" alt="">
+                    <span class="rank">1</span>
+                    <img src="images/cover-2.jpg" alt="">
                     <div>
-                        <span>Wavy</span>
-                        <span>1,207,329 plays</span>
+                        <span>Blue Bands</span>
+                        
                     </div>
+                    <span>1,207,329 plays</span>
                     <span>3:00</span>
                 </li>
                 <li class="popular-item">
-                    <img src="images/cover-2.jpg" alt="">
+                    <span class="rank">2</span>
+                    <img src="images/cover-1.jpg" alt="">
                     <div>
                         <span>XanX Queen</span>
-                        <span>987,451 plays</span>
+                        
                     </div>
+                    <span>987,451 plays</span>
                     <span>2:45</span>
                 </li>
                 <li class="popular-item">
+                    <span class="rank">3</span>
                     <img src="images/cover-3.jpg" alt="">
                     <div>
-                        <span>Floor Seats</span>
-                        <span>654,218 plays</span>
+                        <span>Bitcoin</span>
+                        
                     </div>
+                    <span>654,218 plays</span>
                     <span>3:12</span>
                 </li>
                 <li class="popular-item">
+                    <span class="rank">4</span>
                     <img src="images/cover-4.jpg" alt="">
                     <div>
-                        <span>Goyard</span>
-                        <span>523,891 plays</span>
+                        <span>Last Laugh</span>
+                        
                     </div>
+                    <span>523,891 plays</span>
                     <span>2:58</span>
                 </li>
                 <li class="popular-item">
-                    <img src="images/cover-5.jpg" alt="">
+                    <span class="rank">5</span>
+                    <img src="images/cover-4.jpg" alt="">
                     <div>
-                        <span>CEO</span>
-                        <span>412,657 plays</span>
+                        <span>Packrunner</span>
+                        
                     </div>
+                    <span>412,657 plays</span>
                     <span>3:30</span>
                 </li>
             </ol>
@@ -175,7 +194,7 @@
 
         <section class="about">
             <h2>About</h2>
-            <img src="images/weiland-about.jpg" alt="Weiland">
+            <div class="about-card">
             <p>Weiland (born October 22, 2000) is an American musician and producer from Tampa, Florida. Over time he
                 has slowly crafted a loyal cult following, and it all began from releasing bedroom recorded music on
                 online streaming platforms. His noise was soon noticed by senior executive of G.O.O.D. Music & Universal
@@ -184,7 +203,7 @@
             <dl class="stats">
                 <div>
                     <dt>Listeners</dt>
-                    <dd>1.2M</dd>
+                    <dd>304.5k</dd>
                 </div>
                                 <div>
                     <dt>Followers</dt>
@@ -195,6 +214,7 @@
                     <dd>2</dd>
                 </div>
             </dl>
+            </div>
         </section>
 
         <section class="fans">
@@ -216,8 +236,15 @@
                 </li>
                     <li class="artist-item">
                     <a href="artist.html">
-                        <img src="images/packrunner.jpg" alt="Packrunner">
-                        <span>Packrunner</span>
+                        <img src="images/izaya.jpg" alt="Packrunner">
+                        <span>Izaya Tiji</span>
+                        <span>Artist</span>
+                    </a>
+                </li>
+                <li class="artist-item">
+                    <a href="artist.html">
+                        <img src="images/summ.jpg" alt="Packrunner">
+                        <span>summrs</span>
                         <span>Artist</span>
                     </a>
                 </li>
@@ -230,7 +257,7 @@
         <div class="player-track">
             <img src="images/cover-1.jpg" alt="Track Cover">
             <div>
-                <a href="playlist.html">Wavy</a>
+                <a href="playlist.html">XanX Queen</a>
                 <a href="artist.html">Weiland</a>
             </div>
         </div>
@@ -286,7 +313,7 @@
             </div>
 
             <div class="player-progress">
-                <span>0:00</span>
+                <span>01:10</span>
                 <input type="range" aria-label="Track progress">
                 <span>3:45</span>
             </div>
