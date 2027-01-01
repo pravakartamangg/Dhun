@@ -494,6 +494,21 @@ main h1 {
     font-weight: 600;
     letter-spacing: -0.05em;
 }
+@keyframes heart-fill {
+    0% {
+        fill: transparent;
+        color: var(--accent);
+        transform: scale(0.8);
+    }
+    60% {
+        transform: scale(1.15);
+    }
+    100% {
+        fill: var(--accent);
+        color: var(--accent);
+        transform: scale(1);
+    }
+}
 .sidebar .library > a[aria-current="page"] {
     background: var(--surface-2light);
     color: var(--textlight);
@@ -501,11 +516,23 @@ main h1 {
 .sidebar .library > a[aria-current="page"] svg {
     color: var(--accent);
     fill: currentColor;
+    animation: heart-fill 0.5s ease;
 }
 .playlist-header {
     display: flex;
     align-items: flex-end;
     gap: 30px;
+}
+@keyframes pulse {
+    0% {
+        filter: blur(0px);   
+    }
+    50% {
+        filter: blur(1.01px);
+    }
+    100% {
+        filter: blur(0px);
+    }
 }
 .playlist-header img {
     width: 300px;
@@ -513,7 +540,14 @@ main h1 {
     object-fit: cover;
     border-radius: 12px;
     flex-shrink: 0;
+    filter: blur(0.4px);
+    transition: transform 0.15s, box-shadow 0.15s;
     box-shadow: 0 8px 20px rgb(0 0 0 /0.35 );
+}
+.playlist-header img:hover {
+    transform: scale(1.01);
+    box-shadow: 0 12px 30px rgb(0 0 0 /0.4);
+    animation: pulse 0.3s ease;
 }
 .playlist-header div {
     display: flex;
@@ -558,8 +592,8 @@ main h1 {
     width: 56px;
     height: 56px;
     border-radius: 50%;
-    background: var(--accent);
-    color: var(--surface);
+    background: var(--accentlight);
+    color: var(--surfacelight);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -584,6 +618,143 @@ main h1 {
     width: 28px;
     height: 28px;
     stroke-width: 1.8;
+}
+.tracks h2 {
+    letter-spacing: -0.05em;
+    margin-bottom: 12px;
+}
+.track-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+.track-table th {
+    text-align: left;
+    font-weight: 600;
+    font-size: 0.85rem;
+    color: var(--text-mutedlight);
+    padding: 8px 12px;
+}
+.track-table th:nth-child(3), 
+.track-table th:nth-child(4) {
+    text-align: right;
+}
+.track-table td {
+    padding: 8px 12px;
+    vertical-align: middle;
+}
+.track-table tbody tr:hover {
+    transition: background 0.15s;
+    background: var(--surface-2light);
+}
+.track-number {
+    width: 40px;
+    color: var(--text-mutedlight);
+    font-size: 0.95rem;
+}
+.track-plays, .track-time {
+    text-align: right;
+    color: var(--text-mutedlight);
+    font-size: 0.9rem;
+    font-variant-numeric: tabular-nums;
+}
+.track-plays{
+    width: 120px;
+}
+.track-time {
+    width: 80px;
+}
+.track-title {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.track-title img {
+    width: 48px;
+    height: 48px;
+    object-fit: cover;
+    border-radius: 6px;
+    flex-shrink: 0;
+}
+.track-title div {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+.track-title span {
+    font-size: 0.95rem;
+    font-weight: 600;
+    letter-spacing: -0.05em;
+}
+.track-title a {
+    font-size: 0.85rem;
+    color: var(--text-mutedlight);
+    letter-spacing: -0.05em;
+}.track-title a:hover {
+    color: var(--textlight);
+    text-decoration: underline;
+}
+.track-table tfoot td {
+    padding: 12px;
+    font-size: 0.85rem;
+    color: var(--text-mutedlight);
+    border-top: 1px solid var(--borderlight);
+}
+.recommedned-list {
+    display:flex;
+    flex-direction: column;
+    gap: 4px;
+}
+.recommended-item {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 8px 12px;
+    border-radius: 8px;
+    transition: background 0.15s;
+}
+.recommended-item:hover {
+    background: var(--surface-2light);
+}
+.recommended-song {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    min-width: 0;
+}
+.recommended-song img {
+    width: 48px;
+    height: 48px;
+    object-fit: cover;
+    border-radius: 6px;
+    flex-shrink: 0;
+}
+.recommended-song div {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+.recommended-song span:first-child {
+    font-weight: 600;
+    font-size: 0.95rem;
+    letter-spacing: -0.05em;
+}
+.recommended-song span:last-child {
+    font-size: 0.85rem;
+    color: var(--text-mutedlight);
+    letter-spacing: -0.05em;
+}
+.recommended-item button {
+    margin-left: auto;
+    padding: 8px 20px;
+    border: 1px solid var(--borderlight);
+    border-radius: 999px;
+    font-weight: 600;
+    letter-spacing: -0.05em;
+    transition: background 0.15s;
+    background: var(--surfacelight);
+}
+.recommended-item button:hover {
+    color: var(--text-mutedlight);
 }
 
 
